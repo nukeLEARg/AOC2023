@@ -1,4 +1,4 @@
-# AOC2025 ocaml
+# AOC2023 ocaml
 
 Advent of Code 2023 solutions in OCaml.
 
