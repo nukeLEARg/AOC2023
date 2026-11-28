@@ -1,0 +1,41 @@
+Warning:
+Please install libunwind or libdw development packages during the perf build.
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 27  of event 'cpu-clock:uH'
+# Event count (approx.): 6750000
+#
+# Children      Self  Command    Shared Object         Symbol                            
+# ........  ........  .........  ....................  ..................................
+#
+  [31m   7.41%[m  [31m   7.41%[m  Day04.exe  Day04.exe             [.] Stdlib.List.mem_471
+  [31m   7.41%[m  [31m   7.41%[m  Day04.exe  Day04.exe             [.] caml_obj_with_tag
+  [31m   7.41%[m  [31m   7.41%[m  Day04.exe  Day04.exe             [.] do_some_marking
+  [31m   7.41%[m  [31m   7.41%[m  Day04.exe  Day04.exe             [.] pool_sweep
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Base.Array.filter_mapi_2111
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Base.String.fun_5701
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Core.Map.Make_tree_S1_12146
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Parsexp.Automaton_tables.entry
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Re.Core.category_818
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] Re.Group.offset_426
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] caml_c_call
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] caml_compare
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] caml_darken
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] caml_make_vect
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] caml_scan_global_roots
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] channel_mutex_unlock_default
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] fill_hashtable.constprop.0
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] mark_stack_push_block
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] oldify_mopup
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  Day04.exe             [.] oldify_one
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  ld-linux-x86-64.so.2  [.] 0x000000000001133d
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  ld-linux-x86-64.so.2  [.] 0x0000000000011340
+  [32m   3.70%[m  [32m   3.70%[m  Day04.exe  ld-linux-x86-64.so.2  [.] 0x0000000000011429
+
+
+#
+# (Tip: Create an archive with symtabs to analyse on other machine: perf archive)
+#
